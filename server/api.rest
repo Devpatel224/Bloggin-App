@@ -1,0 +1,8 @@
+POST http://localhost:3000/admin/login
+Content-Type: application/json
+
+{
+  "name": "Admin",
+  "email": "admin@example.com",
+  "password": "admin123"
+}
